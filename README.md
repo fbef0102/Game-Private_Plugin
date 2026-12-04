@@ -211,10 +211,10 @@
     * 限制玩家使用角色語音，當語音次數達到限制之後開始禁止，必須等待冷卻時間結束才能再使用角色語音
   * [kickthevoter](/L4D_插件/Anti_Griefer_防惡意路人/kickthevoter): Make It So The Person Calling The Vote Gets Kicked!
     * 使用Esc->發起投票的人將會被反踢出去伺服器
-  * [anti-friendly_fire_V2](/L4D_插件/Anti_Griefer_防惡意路人/anti-friendly_fire_V2): shoot teammate = shoot yourself V2
-    * 隊友開槍射你會反彈傷害，第二版本
-  * [anti-friendly_fire_RPG](/L4D_插件/Anti_Griefer_防惡意路人/anti-friendly_fire_RPG): shoot teammate = shoot yourself RPG
-    * 隊友開槍射你會反彈傷害，RPG版本
+  * [anti-friendly_fire_V2](/L4D_插件/Anti_Griefer_防惡意路人/anti-friendly_fire_V2): (Multi-feature version) shoot teammate = shoot yourself
+    * 隊友開槍射你會反彈傷害，多功能版本
+  * [anti-friendly_fire_RPG](/L4D_插件/Anti_Griefer_防惡意路人/anti-friendly_fire_RPG): (Multi-feature version + Counter Limit) shoot teammate = shoot yourself
+    * 隊友開槍射你會反彈傷害，多功能版本+計數器
   * [l4d_together](/L4D_插件/Anti_Griefer_防惡意路人/l4d_together): A simple anti - runner system , punish the runner by spawn SI behind her.
     * 離隊伍太遠的玩家，特感代替月亮懲罰你
   * [l4d_elevator_getin_timer](/L4D_插件/Anti_Griefer_防惡意路人/l4d_elevator_getin_timer): When someone presses the elevator button or enters the CEDA Trailer, a timer will display how many time left. If a player is not inside the evelator/CEDA Trailer, slay him

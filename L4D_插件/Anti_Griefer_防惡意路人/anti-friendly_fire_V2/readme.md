@@ -1,5 +1,5 @@
 # Description | 內容
-shoot teammate = shoot yourself V2
+(Multi-feature version) shoot teammate = shoot yourself
 
 > __Note__ <br/>
 This plugin is private, Please contact [me](/#私人插件列表-private-plugins-list)<br/>
@@ -37,6 +37,14 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
         └── anti-friendly_fire_V2.phrases.txt # Multi-language translation | 翻譯多國語言
     ```
 
+* <details><summary>Related Plugin | 相關插件</summary>
+	
+	1. [anti-friendly_fire](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/anti-friendly_fire): (Simple version) shoot your teammate = shoot yourself
+		* 反傷插件，簡單版
+	2. [anti-friendly_fire_RPG](/L4D_插件/Anti_Griefer_防惡意路人/anti-friendly_fire_RPG): (Multi-feature version + Counter Limit) shoot teammate = shoot yourself
+		* 反傷插件，多功能版本+計數器
+</details>
+
 * <details><summary>ConVar | 指令</summary>
 
 	* cfg/sourcemod/anti-friendly_fire_V2.cfg
@@ -53,15 +61,11 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 		```
 </details>
 
-* <details><summary>Related Plugin | 相關插件</summary>
-	
-	1. [anti-friendly_fire](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/anti-friendly_fire): shoot teammate = shoot yourself simple version
-		* 簡單版反傷插件
-	2. [anti-friendly_fire_RPG](/L4D_插件/Anti_Griefer_防惡意路人/anti-friendly_fire_RPG): shoot teammate = shoot yourself RPG
-		* 反傷插件，但是有更多的功能
-</details>
-
 * <details><summary>Changelog | 版本日誌</summary>
+
+	* v2.6 (2026-12-4)
+		* Update data, add keyvalue "RealPlayer", "SurvivorBot", "Self"
+		* Remake code
 
 	* v2.5 (2026-10-21)
 		* Update data, add "immune_bot" keyvalue
@@ -111,7 +115,7 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 
 - - - -
 # 中文說明
-隊友開槍射你會反彈傷害，第二版本
+隊友開槍射你會反彈傷害，多功能版本
 
 * 原理
 	* 控制每個友傷的種類，免疫受傷或者反彈傷害，詳見文件: [data/anti-friendly_fire_V2.cfg](data/anti-friendly_fire_V2.cfg)

@@ -1,5 +1,5 @@
 # Description | 內容
-shoot teammate = shoot yourself RPG
+(Multi-feature version + Counter Limit) shoot teammate = shoot yourself
 
 > __Note__ <br/>
 This plugin is private, Please contact [me](/#私人插件列表-private-plugins-list)<br/>
@@ -60,6 +60,14 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
         └── anti-friendly_fire_RPG.phrases.txt # Multi-language translation | 翻譯多國語言
     ```
 
+* <details><summary>Related Plugin | 相關插件</summary>
+
+	1. [anti-friendly_fire](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/anti-friendly_fire): (Simple version) shoot your teammate = shoot yourself
+		* 反傷插件，簡單版
+	2. [anti-friendly_fire_V2](/L4D_插件/Anti_Griefer_防惡意路人/anti-friendly_fire_V2): (Multi-feature version) shoot teammate = shoot yourself
+		* 反傷插件，多功能版本
+</details>
+
 * <details><summary>ConVar | 指令</summary>
 
 	* cfg/sourcemod/anti-friendly_fire_RPG.cfg
@@ -82,10 +90,10 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 		// Attack counter added to attacker each time friendly fire.
 		l4d_rpg_friendly_fire_damage_add "0.25"
 
-		// If 1, kill attacker if he reaches ff counter limit. (Default: 6)
+		// If 1, kill attacker if reaches ff counter limit. (Default: 6)
 		l4d_rpg_friendly_fire_count_limit "6"
 
-		// If 1, kill attacker if his reaches ff damage limit. (Default: 100)
+		// If 1, kill attacker if reaches ff damage limit. (Default: 100)
 		l4d_rpg_friendly_fire_damage_limit "100"
 
 		// If attacker is a new player who just joins the server, time in seconds to disable ff damage from him. (0=Off)
@@ -97,17 +105,13 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 		```
 </details>
 
-* <details><summary>Related Plugin | 相關插件</summary>
-
-	1. [anti-friendly_fire](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/anti-friendly_fire): shoot teammate = shoot yourself simple version
-		* 簡單版反傷插件
-	2. [anti-friendly_fire_V2](/L4D_插件/Anti_Griefer_防惡意路人/anti-friendly_fire_V2): shoot teammate = shoot yourself V2
-		* 簡單版反傷插件，第二版本
-</details>
-
 * <details><summary>Changelog | 版本日誌</summary>
 
-	* v2.6 (2026-10-21)
+	* v2.9 (2026-12-4)
+		* Update data, add keyvalue "RealPlayer", "SurvivorBot", "Self"
+		* Remake code
+		
+	* v2.8 (2026-10-21)
 		* Update data, add "immune_bot" keyvalue
 
 	* v2.7 (2026-9-6)
@@ -162,7 +166,7 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 
 - - - -
 # 中文說明
-隊友開槍射你會反彈傷害，RPG版本
+隊友開槍射你會反彈傷害，多功能版本+計數器
 
 * 原理
 	* 友傷產生時
