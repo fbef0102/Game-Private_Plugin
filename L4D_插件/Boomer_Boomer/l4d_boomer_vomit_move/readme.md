@@ -7,6 +7,12 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 
 * [Video | 影片展示](https://youtu.be/qpM2dONgfvU)
 
+* Apply to | 適用於
+	```
+	L4D1
+	L4D2
+	```
+
 * Image | 圖示
 	<br/>![l4d_boomer_vomit_move_1](image/l4d_boomer_vomit_move_1.gif)
 	<br/>![l4d_boomer_vomit_move_2](image/l4d_boomer_vomit_move_2.gif)
@@ -21,6 +27,15 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 	1. [left4dhooks](https://forums.alliedmods.net/showthread.php?t=321696)
 	2. [Actions](https://forums.alliedmods.net/showthread.php?t=336374)
 
+* Directory Structure | 檔案結構
+	```php
+    /
+    ├── plugins/
+    │   └── l4d_boomer_vomit_move.smx        # Compiled plugin | 已編譯的插件
+    └── scripting/
+        └── l4d_boomer_vomit_move.sp         # Source code | 源碼
+    ```
+
 * <details><summary>ConVar | 指令</summary>
 
 	* cfg/sourcemod/l4d_boomer_vomit_move.cfg
@@ -29,17 +44,6 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 		l4d_boomer_vomit_move_enable "1"
 		```
 </details>
-
-* <details><summary>Command | 命令</summary>
-
-	None
-</details>
-
-* Apply to | 適用於
-	```
-	L4D1
-	L4D2
-	```
 
 * <details><summary>Changelog | 版本日誌</summary>
 

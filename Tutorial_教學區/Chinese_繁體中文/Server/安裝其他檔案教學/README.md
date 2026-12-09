@@ -355,7 +355,6 @@
 		* 法二：windows降級到windows 7
 		* 法三：租一台linux系統
 		* 法四：[從大廳匹配到專屬伺服器](/Tutorial_教學區/Chinese_繁體中文/Server/安裝伺服器與插件/README.md#如何從大廳匹配到專屬伺服器)，可以將tickrate變回100，至於為何會這樣，我也不知道
-		* 法五: [Windows調整時鐘精度工具](https://b23.tv/NQxIT55)，強制解鎖sv
 </details>
 
 * <details><summary>問題2: 為什麼我的tickrate網路數據沒有到100?</summary>

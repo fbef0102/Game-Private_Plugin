@@ -147,9 +147,6 @@
 
    * (L4D2 linux/windows) [l4d2_null_cusercmd_fix](https://forums.alliedmods.net/showpost.php?p=2784704&postcount=6): 修正崩潰: ```CLagCompensationManager::StartLagCompensation with NULL CUser```
 
-   * (L4D2 linux/windows) [code_patcher](https://github.com/SirPlease/L4D2-Competitive-Rework/blob/master/addons/sourcemod/scripting/code_patcher.sp): 修復L4D2在2019大更新之後開火或走在水裡面時會掉tick的問題
-      * 要裝[Gamedata文件](https://github.com/SirPlease/L4D2-Competitive-Rework/blob/master/addons/sourcemod/gamedata/code_patcher.txt)
-
    * (L4D1/2 linux/windows) [cutlrbtreefix](https://github.com/fdxx/cutlrbtreefix/releases): 修復崩潰: ```CUtlRBTree overflow```
 
    * (L4D2 linux/windows) [SV_SolidMoved](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/SV_SolidMoved-Fix): 修復崩潰 ```SV_SolidMoved``` 涵式內的空指針
@@ -162,12 +159,9 @@
 
    * (L4D2 windows) [Tier_MemScan_Detour](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/Tier_MemScan_Detour): 修復崩潰 ```tier0.dll``` 涵式相關記憶體錯誤
 
-   * (L4D1 linux/windows) [Fix_CM_VCollideForModel_Detour](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/Fix_CM_VCollideForModel_Detour): 修復崩潰: 傳給```CM_VCollideForModel``` 涵式內的zero pointer
+   * (L4D1 linux/windows) [Fix_CM_VCollideForModel_Detour](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/Fix_CM_VCollideForModel_Detour): 修復崩潰: 傳給```CM_VCollideForModel``` 涵式內的Null Model空指針
 
    * (L4D1 linux/windows) [l4d_physenv_teardown_fix](https://github.com/Volence/riverside-l4d-plugins/blob/main/addons/sourcemod/scripting/l4d_physenv_teardown_fix.sp): L4D1 的 vphysics 在換圖時面臨的崩潰問題。這bug非常罕見
-
-   * (L4D1 linux/windows) [l4d_nullmodel_guard](https://github.com/Volence/riverside-l4d-plugins/blob/main/addons/sourcemod/scripting/l4d_nullmodel_guard.sp): 因 L4D1 Engine 內 CM_VCollideForModel 未做 NULL 判斷，無 model 鍵值的 func_* 實體（SOLID_VPHYSICS / SOLID_BSP）在被任何 Trace 射線擊中時會引發 segfault 崩潰
-      * L4D2 無此問題，故移植二代地圖常包含此漏洞
 </details>
 
 * <details><summary><b>防駭客與外掛</b></summary>
