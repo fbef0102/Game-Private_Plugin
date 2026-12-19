@@ -162,6 +162,8 @@
    * (L4D1 linux/windows) [Fix_CM_VCollideForModel_Detour](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/Fix_CM_VCollideForModel_Detour): 修復崩潰: 傳給```CM_VCollideForModel``` 涵式內的Null Model空指針
 
    * (L4D1 linux/windows) [l4d_physenv_teardown_fix](https://github.com/Volence/riverside-l4d-plugins/blob/main/addons/sourcemod/scripting/l4d_physenv_teardown_fix.sp): L4D1 的 vphysics 在換圖時面臨的崩潰問題。這bug非常罕見
+
+   * (L4D1 linux/windows) [l4d_baseline_keep](https://github.com/Volence/riverside-l4d-plugins/blob/main/addons/sourcemod/scripting/l4d_baseline_keep.sp): 修正引擎在伺服器主動進行 full update 時，保持實體基線，避免客戶端卡頓後看見隱形的特感
 </details>
 
 * <details><summary><b>防駭客與外掛</b></summary>

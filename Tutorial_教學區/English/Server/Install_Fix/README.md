@@ -152,6 +152,8 @@
    * (L4D1 linux/windows) [Fix_CM_VCollideForModel_Detour](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/Fix_CM_VCollideForModel_Detour): Fixed server crash caused by null model passed to ```CM_VCollideForModel``` function
 
    * (L4D1 linux/windows) [l4d_physenv_teardown_fix](https://github.com/Volence/riverside-l4d-plugins/blob/main/addons/sourcemod/scripting/l4d_physenv_teardown_fix.sp): Stops the vphysics use-after-free that can crash the server at a level change.
+
+   * (L4D1 linux/windows) [l4d_baseline_keep](https://github.com/Volence/riverside-l4d-plugins/blob/main/addons/sourcemod/scripting/l4d_baseline_keep.sp): Engine fix, keep entity baselines on a server-initiated full update (invisible special infected after a client stall)
 </details>
 
 * <details><summary><b>Hacker and Cheat</b></summary>

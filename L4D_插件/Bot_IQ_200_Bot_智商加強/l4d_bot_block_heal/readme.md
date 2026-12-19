@@ -22,6 +22,10 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 	* Survivor bots will not heal or take pills/adrenaline shots if their health is still fine.
 	* Survivor bots will not try to heal others or give pills/adrenaline shots if target's health is still fine.
 	* Block bots from immediately takeing pills/adrenaline passed by teammates if health is fine, switch to main weapons.
+	* Bots will ignore incap count limit andhealth threshold set by this plugin
+		* Once final starts
+		* Once an infinite horde is active (not finale)
+		* Once the Tank approaches within specific range
 </details>
 
 * Require | 必要安裝
@@ -48,11 +52,14 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 		// If 1, Block bots from immediately takeing pills/adrenaline passed by teammates if health is fine, switch to main weapons.
 		l4d_bot_block_heal_given_stop_use "1"
 
-		// If 1, bots will ignore incap count limit set by this plugin once final starts
-		l4d_bot_block_heal_final_ignore_incaps "1"
+		// If 1, Bots will ignore incap count limit and health threshold set by this plugin once finale starts
+		l4d_bot_block_heal_final_ignore "1"
 
-		// If 1, bots will ignore health threshold set by this plugin once final starts
-		l4d_bot_block_heal_final_ignore_threshold "0"
+		// (L4D2) If 1, Bots will ignore incap count limit and health threshold set by this plugin once an infinite horde is active (not finale)
+		l4d_bot_block_heal_infinite_horde_ignore "1"
+
+		// Bots will ignore incap count limit and health threshold set by this plugin once the Tank approaches within this range (0=Off)
+		l4d_bot_block_heal_tank_range_ignore "500.0"
 
 		// Allow bots to use First Aid Kits when the bot itself health is less than or equal to this value. (0=Prohibited)
 		l4d_bot_block_heal_kit_self_threshold "40"
@@ -112,6 +119,13 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 
 * <details><summary>Changelog | 版本日誌</summary>
 
+	* v1.4h (2026-12-19)
+		* Update cvars
+		* Bots will ignore incap count limit andhealth threshold set by this plugin
+			* Once final starts
+			* Once an infinite horde is active (not finale)
+			* Once the Tank approaches within specific range
+
 	* v1.3h (2026-10-13)
 		* Bots will ignore incap count limit set by this plugin once final starts
 		* Bots will ignore health threshold set by this plugin once final starts
@@ -152,11 +166,14 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 		// 為1時，遞給Bot藥丸與針的時候，Bot如果血量健康不會馬上吃下去，切回主武器
 		l4d_bot_block_heal_given_stop_use "1"
 
-		// 為1時，當救援開始後，Bot思考醫療物品時忽略此插件設置的倒地次數限制
-		l4d_bot_block_heal_final_ignore_incaps "1"
+		// 為1時，當救援開始後，Bot思考醫療物品時忽略此插件設置的一切限制
+		l4d_bot_block_heal_final_ignore "1"
 
-		// 為1時，當救援開始後，Bot思考醫療物品時忽略此插件設置的血量限制
-		l4d_bot_block_heal_final_ignore_threshold "0"
+		// (L4D2) 為1時，當無限屍潮開始後，Bot思考醫療物品時忽略此插件設置的一切限制 (不是最後一關)
+		l4d_bot_block_heal_infinite_horde_ignore "1"
+
+		// 為1時，當坦克接近Bot到此範圍內時，Bot思考醫療物品時忽略此插件設置的一切限制 (0=關閉)
+		l4d_bot_block_heal_tank_range_ignore "500.0"
 
 		// Bot何時才會對自己使用治療包
 		// 自身的血量小於等於此數值 (0=永遠禁止治療)
