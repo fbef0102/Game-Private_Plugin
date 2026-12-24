@@ -11,7 +11,8 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 	L4D2
 	```
 
-* [Video | 影片展示](https://youtu.be/NoMHRxnKnFI)
+* Video | 影片展示
+<br/>[![封面](https://img.youtube.com/vi/NoMHRxnKnFI/0.jpg)](https://youtu.be/NoMHRxnKnFI)
 
 * Image
 	<br/>![l4d_h_csm_1](image/l4d_h_csm_1.jpg)
@@ -39,6 +40,25 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 	1. [left4dhooks](https://forums.alliedmods.net/showthread.php?t=321696)
 	2. [[INC] Multi Colors](https://github.com/fbef0102/L4D1_2-Plugins/releases/tag/Multi-Colors)
 	3. [l4d2_vocalizebasedmodel](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/l4d2_vocalizebasedmodel)
+
+* Directory Structure | 檔案結構
+	```php
+    /
+    ├── plugins/
+    │   └── l4d_h_csm.smx            # Compiled plugin | 已編譯的插件
+    ├── scripting/
+    │   ├── include/ 
+    │   │   └── l4d_h_csm.inc        # API | 給會寫插件的人
+    │   └── l4d_h_csm.sp             # Source code | 源碼
+    └── translations/
+        └── l4d_h_csm.phrases.txt    # Multi-language translation | 翻譯多國語言
+    ```
+
+* <details><summary>Related Plugin | 相關插件</summary>
+
+	1. [l4d2_vocalizebasedmodel](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/l4d2_vocalizebasedmodel): Survivors will vocalize based on their model
+		> 依照目前模組給予相對應的角色語音
+</details>
 
 * <details><summary>ConVar</summary>
 
@@ -134,26 +154,11 @@ This plugin is private, Please contact [me](/#私人插件列表-private-plugins
 		```
 </details>
 
-* <details><summary>API | 串接</summary>
-
-	* [l4d_h_csm.inc](scripting/include/l4d_h_csm.inc)
-		```php
-		library name: l4d_h_csm
-		```
-</details>
-
-* Translation Support | 支援翻譯
-	```
-	translations/l4d_h_csm.phrases.txt
-	```
-
-* <details><summary>Related Plugin | 相關插件</summary>
-
-	1. [l4d2_vocalizebasedmodel](https://github.com/fbef0102/L4D1_2-Plugins/tree/master/l4d2_vocalizebasedmodel): Survivors will vocalize based on their model
-		> 依照目前模組給予相對應的角色語音
-</details>
-
 * <details><summary>Changelog | 版本日誌</summary>
+
+	* v2.1h (2026-12-24)
+		* Clean up and organize code
+		* Update translation, menu
 
 	* v2.0h (2026-8-4)
 		* Optimize code

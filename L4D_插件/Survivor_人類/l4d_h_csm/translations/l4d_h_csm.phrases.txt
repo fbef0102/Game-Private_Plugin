@@ -1,7 +1,3 @@
-// English by HarryPotter
-// Traditional Chinese by HarryPotter
-// Simplified Chinese by HarryPotter
-
 "Phrases"
 {
 	"Bill"
@@ -139,35 +135,31 @@
 	}
 	"Character Select Menu is currently disabled."
 	{
-		"#format" 		"{1:t}"
-		"en"	"[CSM] Character Select {1} is currently disabled."
-		"zho"	"[CSM] CSM角色選擇{1}目前不能使用"
-		"chi"	"[CSM] CSM角色选择{1}目前不能使用"
-		"ru"	"[CSM] Выбор персонажа {1} в настоящее время отключен."
+		"en"	"[CSM] Character Select Menu is currently disabled."
+		"zho"	"[CSM] CSM角色選擇介面目前不能使用"
+		"chi"	"[CSM] CSM角色选择界面目前不能使用"
+		"ru"	"[CSM] Выбор персонажа Меню в настоящее время отключен."
 	}
 	"You don't have access"
 	{
-		"#format" 		"{1:t}"
-		"en"	"[CSM] You don't have access to use Character Select {1}"
-		"zho"	"[CSM] 你沒有權限使用 CSM角色選擇{1}"
-		"chi"	"[CSM] 你没有权限使用 CSM角色选择{1}"
-		"ru"	"[CSM] У вас нет доступа к использованию выбора персонажа {1}"
+		"en"	"[CSM] You don't have access to use Character Select Menu"
+		"zho"	"[CSM] 你沒有權限使用 CSM角色選擇介面"
+		"chi"	"[CSM] 你没有权限使用 CSM角色选择界面"
+		"ru"	"[CSM] У вас нет доступа к использованию выбора персонажа Меню"
 	}
 	"Character Select Menu is only available to survivors."
 	{
-		"#format" 		"{1:t}"
-		"en"	"[CSM] Character Select {1} is only available to survivors."
-		"zho"	"[CSM] 只限倖存者使用 CSM角色選擇{1}"
-		"chi"	"[CSM] 只限生还者使用 CSM角色选择{1}"
-		"ru"	"[CSM] Выбор персонажа {1} доступен только выжившим."
+		"en"	"[CSM] Character Select Menu is only available to survivors."
+		"zho"	"[CSM] 只限倖存者使用 CSM角色選擇介面"
+		"chi"	"[CSM] 只限生还者使用 CSM角色选择界面"
+		"ru"	"[CSM] Выбор персонажа Меню доступен только выжившим."
 	}
 	"You must be alive to use the Character Select Menu!"
 	{
-		"#format" 		"{1:t}"
-		"en"	"[CSM] You must be alive to use the Character Select {1}!"
-		"zho"	"[CSM] 死人不能使用 CSM角色選擇{1}"
-		"chi"	"[CSM] 死人不能使用 CSM角色选择{1}"
-		"ru"	"[CSM] Вы должны быть живы, чтобы использовать выбор персонажа {1}!"
+		"en"	"[CSM] You must be alive to use the Character Select Menu!"
+		"zho"	"[CSM] 死人不能使用 CSM角色選擇介面"
+		"chi"	"[CSM] 死人不能使用 CSM角色选择界面"
+		"ru"	"[CSM] Вы должны быть живы, чтобы использовать выбор персонажа Меню!"
 	}
 	"limit"
 	{
@@ -178,39 +170,39 @@
 	}
 	"Adm changes your character (C)"
 	{
-		"#format" 		"{1:t}"
-		"en"	"[{olive}CSM{default}] Adm({lightgreen}%N{default}) changes your character to {green}{1}{default}"
-		"zho"	"[{olive}CSM{default}] 管理員({lightgreen}%N{default}) 改變你的角色為 {green}{1}{default}"
-		"chi"	"[{olive}CSM{default}] 管理员({lightgreen}%N{default}) 改变你的角色为 {green}{1}{default}"
-		"ru"	"[{olive}CSM{default}] Админ({lightgreen}%N{default}) меняет вашего персонажа на {green}{1}{default}"
+		"#format" 		"{1:N},{2:s}"
+		"en"	"[{olive}CSM{default}] Adm({lightgreen}{1}{default}) changes your character to {green}{2}{default}"
+		"zho"	"[{olive}CSM{default}] 管理員({lightgreen}{1}{default}) 改變你的角色為 {green}{2}{default}"
+		"chi"	"[{olive}CSM{default}] 管理员({lightgreen}{1}{default}) 改变你的角色为 {green}{2}{default}"
+		"ru"	"[{olive}CSM{default}] Админ({lightgreen}{1}{default}) меняет вашего персонажа на {green}{2}{default}"
 	}
 	"Adm changes your character"
 	{
-		"#format" 		"{1:t}"
-		"en"	"[CSM] Adm(%N) changes your character to {1}"
-		"zho"	"[CSM] 管理員(%N) 改變你的角色為 {1}"
-		"chi"	"[CSM] 管理员(%N) 改变你的角色为 {1}"
-		"ru"	"[CSM] Админ(%N) меняет вашего персонажа на {1}"
+		"#format" 		"{1:N},{2:s}"
+		"en"	"[CSM] Adm({1}) changes your character to {1}"
+		"zho"	"[CSM] 管理員({1}) 改變你的角色為 {1}"
+		"chi"	"[CSM] 管理员({1}) 改变你的角色为 {1}"
+		"ru"	"[CSM] Админ({1}) меняет вашего персонажа на {1}"
 	}
 	"You change client character (C)"
 	{
-		"#format" 		"{1:t}"
-		"en"	"[{olive}CSM{default}] You change {olive}%N{default}'s character to {green}{1}{default}"
-		"zho"	"[{olive}CSM{default}] 你改變 {olive}%N{default} 的角色為 {green}{1}{default}"
-		"chi"	"[{olive}CSM{default}] 你改变 {olive}%N{default} 的角色为 {green}{1}{default}"
-		"ru"	"[{olive}CSM{default}] Вы изменили {olive}%N{default} персонажа на {green}{1}{default}"
+		"#format" 		"{1:N},{2:s}"
+		"en"	"[{olive}CSM{default}] You change {olive}{1}{default}'s character to {green}{2}{default}"
+		"zho"	"[{olive}CSM{default}] 你改變 {olive}{1}{default} 的角色為 {green}{2}{default}"
+		"chi"	"[{olive}CSM{default}] 你改变 {olive}{1}{default} 的角色为 {green}{2}{default}"
+		"ru"	"[{olive}CSM{default}] Вы изменили {olive}{1}{default} персонажа на {green}{2}{default}"
 	}
 	"You change client character"
 	{
-		"#format" 		"{1:t}"
-		"en"	"[CSM] You change %N's character to {1}"
-		"zho"	"[CSM] 你改變 %N 的角色為 {1}"
-		"chi"	"[CSM] 你改变 %N 的角色为 {1}"
-		"ru"	"[CSM] Вы изменили %N персонаж на {1}"
+		"#format" 		"{1:N},{2:s}"
+		"en"	"[CSM] You change {1}'s character to {2}"
+		"zho"	"[CSM] 你改變 {1} 的角色為 {2}"
+		"chi"	"[CSM] 你改变 {1} 的角色为 {2}"
+		"ru"	"[CSM] Вы изменили {1} персонаж на {2}"
 	}
 	"Your character (C)"
 	{
-		"#format" 		"{1:t}"
+		"#format" 		"{1:s}"
 		"en"	"[{olive}CSM{default}] Your character is now {green}{1}{default}"
 		"zho"	"[{olive}CSM{default}] 你的角色目前為 {green}{1}{default}"
 		"chi"	"[{olive}CSM{default}] 你的角色目前为 {green}{1}{default}"
@@ -271,7 +263,7 @@
 	
 	"Target character is already (C)"
 	{
-		"#format" 		"{1:N},{2:t}"
+		"#format" 		"{1:N},{2:s}"
 		"en"	"[{olive}CSM{default}] Target {olive}{1}{default} character is already {green}{2}{default}!"
 		"zho"	"[{olive}CSM{default}] 目標玩家 {olive}{1}{default} 的角色已是 {green}{2}{default}！"
 		"chi"	"[{olive}CSM{default}] 目标玩家 {olive}{1}{default} 的角色已是 {green}{2}{default}！"
@@ -280,7 +272,7 @@
 	
 	"Your character is already (C)"
 	{
-		"#format" 		"{1:t}"
+		"#format" 		"{1:s}"
 		"en"	"[{olive}CSM{default}] Your character is already {green}{1}{default}"
 		"zho"	"[{olive}CSM{default}] 你的角色已是 {green}{1}{default}"
 		"chi"	"[{olive}CSM{default}] 你的角色已是 {green}{1}{default}"
@@ -288,11 +280,18 @@
 	}
 	"Your character is already"
 	{
-		"#format" 		"{1:t}"
+		"#format" 		"{1:s}"
 		"en"	"[CSM] Your character is already {1}"
 		"zho"	"[CSM] 你的角色已是 {1}"
 		"chi"	"[CSM] 你的角色已是 {1}"
 		"ru"	"[CSM] Вы уже имеете персонажа {1}"
+	}
+	"(Current)"
+	{
+		"en"	" (Current)"
+		"zho"	" (當前角色)"
+		"chi"	" (当前角色)"
+		"ru"	" (Текущая должность)"
 	}
 }
 
